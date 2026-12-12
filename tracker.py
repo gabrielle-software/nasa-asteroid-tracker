@@ -6,6 +6,7 @@ import requests
 
 BASE_URL = "https://nasa.gov"
 
+
 def fetch_asteroids(start_date: str, end_date: str, api_key: str = "DEMO_KEY") -> list[dict]:
     params = {"start_date": start_date, "end_date": end_date, "api_key": api_key}
     response = requests.get(BASE_URL, params=params, timeout=15)
